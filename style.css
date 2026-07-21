@@ -1,0 +1,191 @@
+/* ==========================================
+   1. THIẾT LẬP CHUNG
+   ========================================== */
+body {
+    background-color: #fdfbf7; /* Màu trắng kem */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a4a4a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   2. KHUNG CÂU HỎI & ĐÁP ÁN
+   ========================================== */
+.game-container {
+    background-color: #f4efe6; /* Màu be */
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    max-width: 550px;
+    width: 100%;
+    text-align: center;
+}
+
+.story-text {
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.secret-link {
+    color: #c48c46; /* Màu vàng đất */
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ==========================================
+   3. ĐÁP ÁN & HIỆU ỨNG HOVER
+   ========================================== */
+.choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    display: block;
+    padding: 14px 20px;
+    background-color: #8b7d6b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 500;
+    text-align: left;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hiệu ứng hover */
+.btn:hover {
+    background-color: #6b5e4f;
+    transform: translateY(-2px);
+}
+
+.btn-scale {
+    composes: btn;
+    text-align: left;
+}
+
+
+/* ==========================================
+   4. PHẦN REPLAY
+   ========================================== */
+.reply-container {
+    text-align: center;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.reply-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: #5a5044;
+    margin-bottom: 40px;
+}
+
+/* Cụm nút Điều hướng (Back và Next) */
+.navigation-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-nav {
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+/* Nút Back */
+.btn-back {
+    background-color: #e0d8cb;
+    color: #6b5e4f;
+}
+.btn-back:hover {
+    background-color: #d1c7b5;
+}
+
+/* Nút Next */
+.btn-next {
+    background-color: #c48c46; /* Màu vàng đất */
+    color: #ffffff;
+}
+.btn-next:hover {
+    background-color: #aa7432;
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   5. PREMIUM CONTENT
+   ========================================== */
+.premium-container {
+    text-align: center;
+    animation: fadeIn 1.2s ease-out; /* Hiệu ứng */
+}
+
+.premium-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #c48c46; /* Màu vàng đất */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    
+    /* Hiệu ứng lấp lánh */
+    animation: pulse 2s infinite ease-in-out; 
+}
+
+.hpbd-text {
+    font-size: 45px;
+    font-weight: 900;
+    color: #8b7d6b;
+    margin: 20px 0;
+    text-shadow: 2px 2px 0px #f4efe6;
+}
+
+/* Keyframes cho các hiệu ứng chuyển động */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.9;
+    }
+    50% {
+        transform: scale(1.03);
+        opacity: 1;
+    }
+	/* ==========================================
+   6. BỔ SUNG CHO TRANG START GAME
+   ========================================== */
+.game-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #8b7d6b; /* Màu be đậm */
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.animate-start {
+    animation: fadeIn 1s ease-out;
+}
+}
